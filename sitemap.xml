@@ -14,5 +14,9 @@
       <image:loc>https://www.appletreeinfotech.in/images/top-4-career-development-courses.jpg</image:loc>
       <image:title>Top 4 Career Development Courses at AppleTree Infotech</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://www.appletreeinfotech.in/images/python-with-data-analysis-banner.jpg</image:loc>
+      <image:title>Python with Data Analysis Course Banner - NumPy, Pandas, SQL and Power BI at AppleTree Infotech</image:title>
+    </image:image>
   </url>
 </urlset>

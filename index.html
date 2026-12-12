@@ -176,13 +176,14 @@
             { "@type": "ListItem", "position": 1, "name": "Java Full Stack Development" },
             { "@type": "ListItem", "position": 2, "name": "Python, AI, ML & AI Agents (8 Months)" },
             { "@type": "ListItem", "position": 3, "name": "Data Science with AI (Python)" },
-            { "@type": "ListItem", "position": 4, "name": "MERN Stack Development" },
-            { "@type": "ListItem", "position": 5, "name": "Digital Marketing with AI" },
-            { "@type": "ListItem", "position": 6, "name": "Website Design & UI/UX" },
-            { "@type": "ListItem", "position": 7, "name": "SAP FICO & SAP ABAP" },
-            { "@type": "ListItem", "position": 8, "name": "Python Coding for Kids (Age 10+)" },
-            { "@type": "ListItem", "position": 9, "name": "PGT / TGT Computer Science Crash Course 2026" },
-            { "@type": "ListItem", "position": 10, "name": "Advance Excel + Tally Prime + SAP FICO" }
+            { "@type": "ListItem", "position": 4, "name": "Python with Data Analysis" },
+            { "@type": "ListItem", "position": 5, "name": "MERN Stack Development" },
+            { "@type": "ListItem", "position": 6, "name": "Digital Marketing with AI" },
+            { "@type": "ListItem", "position": 7, "name": "Website Design & UI/UX" },
+            { "@type": "ListItem", "position": 8, "name": "SAP FICO & SAP ABAP" },
+            { "@type": "ListItem", "position": 9, "name": "Python Coding for Kids (Age 10+)" },
+            { "@type": "ListItem", "position": 10, "name": "PGT / TGT Computer Science Crash Course 2026" },
+            { "@type": "ListItem", "position": 11, "name": "Advance Excel + Tally Prime + SAP FICO" }
           ]
         },
         {
@@ -489,25 +490,26 @@
 
     <!-- 1. Sticky Navigation Header -->
     <header class="sticky top-0 z-40 shadow-sm glass-nav">
-        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 min-h-16 sm:min-h-20 py-2 flex items-center justify-between gap-2 sm:gap-4">
-            <!-- Brand Logo -->
-            <a href="#" class="flex items-center gap-2 sm:gap-3 group min-w-0 shrink">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 min-h-16 sm:min-h-20 py-2 flex items-center justify-between gap-2 sm:gap-3">
+            <!-- Brand Logo (Never truncated so full name always fits cleanly) -->
+            <a href="#" class="flex items-center gap-2 sm:gap-3 group shrink-0">
                 <div class="w-9 h-9 sm:w-11 sm:h-11 bg-gradient-to-br from-red-600 to-emerald-600 rounded-xl flex items-center justify-center text-white font-black text-lg sm:text-2xl shadow-md group-hover:scale-105 transition shrink-0">
                     <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
                 </div>
-                <div class="min-w-0">
-                    <div class="text-base min-[380px]:text-lg sm:text-2xl lg:text-3xl font-black tracking-tight leading-none font-heading truncate">
-                        <span class="brand-apple">Apple</span><span class="brand-tree">Tree</span> <span class="brand-infotech">INFOTECH</span>
+                <div>
+                    <div class="text-base min-[420px]:text-lg sm:text-xl xl:text-2xl font-black tracking-tight leading-none font-heading whitespace-nowrap">
+                        <span class="brand-apple">Apple</span><span class="brand-tree">Tree</span>
+                        <span class="brand-infotech block min-[420px]:inline text-[11px] min-[420px]:text-lg sm:text-xl xl:text-2xl tracking-[0.14em] min-[420px]:tracking-tight mt-0.5 min-[420px]:mt-0">INFOTECH</span>
                     </div>
-                    <span class="text-[9px] sm:text-[11px] font-bold text-slate-600 tracking-widest uppercase block mt-0.5 sm:mt-1 truncate">
+                    <span class="text-[9px] sm:text-[11px] font-bold text-slate-600 tracking-widest uppercase block mt-0.5 sm:mt-1 whitespace-nowrap">
                         Learn &bull; Build &bull; Grow
                     </span>
                 </div>
             </a>
 
-            <!-- Desktop Nav Links (Visible on 1024px+ screens) -->
-            <nav aria-label="Primary" class="hidden lg:flex items-center gap-3 xl:gap-5 font-semibold text-xs xl:text-sm text-slate-700 whitespace-nowrap">
-                <a href="#" class="hover:text-red-600 transition flex items-center gap-1.5">
+            <!-- Desktop Nav Links (Visible on 1280px+ screens so brand name & links never crowd) -->
+            <nav aria-label="Primary" class="hidden xl:flex items-center gap-2.5 2xl:gap-4 font-semibold text-xs 2xl:text-sm text-slate-700 whitespace-nowrap">
+                <a href="#" class="hover:text-red-600 transition flex items-center gap-1">
                     <i class="fa-solid fa-house text-amber-600" aria-hidden="true"></i> Home
                 </a>
                 <a href="#courses" class="hover:text-red-600 transition">Courses</a>
@@ -526,25 +528,25 @@
                 <a href="#enquiry" class="hover:text-emerald-700 transition font-bold">Enquiry</a>
             </nav>
 
-            <!-- Header Quick Contact CTA & Mobile Menu Toggle -->
-            <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-                <a href="tel:+917503962162" class="hidden sm:inline-flex items-center space-x-2 text-slate-700 hover:text-red-600 font-bold text-sm px-2 py-2">
+            <!-- Header Quick Contact CTA & Mobile/Tablet Menu Toggle -->
+            <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+                <a href="tel:+917503962162" class="hidden sm:inline-flex xl:hidden 2xl:inline-flex items-center space-x-2 text-slate-700 hover:text-red-600 font-bold text-sm px-2 py-2 whitespace-nowrap">
                     <i class="fa-solid fa-phone-volume text-red-600" aria-hidden="true"></i>
                     <span>+91 7503962162</span>
                 </a>
-                <a href="https://wa.me/917503962162?text=Hello%20AppleTree%20Infotech,%20I%20want%20to%20claim%20the%20December%20Offer%20(10th-20th%20Dec%202026):%2025%25%20OFF%20or%20Buy%201%20Get%201%20Course%20Free!" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-2 sm:px-5 sm:py-2.5 min-h-[44px] rounded-xl font-bold text-xs sm:text-sm inline-flex items-center gap-1.5 sm:gap-2 shadow-md transition whitespace-nowrap">
+                <a href="https://wa.me/917503962162?text=Hello%20AppleTree%20Infotech,%20I%20want%20to%20claim%20the%20December%20Offer%20(10th-20th%20Dec%202026):%2025%25%20OFF%20or%20Buy%201%20Get%201%20Course%20Free!" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-2 sm:px-4 xl:px-5 sm:py-2.5 min-h-[44px] rounded-xl font-bold text-xs sm:text-sm inline-flex items-center gap-1.5 sm:gap-2 shadow-md transition whitespace-nowrap">
                     <i class="fa-brands fa-whatsapp text-base sm:text-lg" aria-hidden="true"></i>
-                    <span><span class="hidden min-[400px]:inline">Claim </span>Offer</span>
+                    <span><span class="hidden min-[460px]:inline">Claim </span>Offer</span>
                 </a>
-                <button type="button" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNavPanel" aria-label="Toggle navigation menu" class="lg:hidden min-w-[44px] min-h-[44px] px-2.5 rounded-xl bg-white/80 hover:bg-white text-slate-800 border border-slate-300/90 inline-flex items-center justify-center gap-1.5 font-bold text-xs shadow-sm transition">
+                <button type="button" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNavPanel" aria-label="Toggle navigation menu" class="xl:hidden min-w-[44px] min-h-[44px] px-2.5 rounded-xl bg-white/80 hover:bg-white text-slate-800 border border-slate-300/90 inline-flex items-center justify-center gap-1.5 font-bold text-xs shadow-sm transition">
                     <i class="fa-solid fa-bars text-base" aria-hidden="true"></i>
-                    <span class="hidden min-[380px]:inline">Menu</span>
+                    <span class="hidden min-[460px]:inline">Menu</span>
                 </button>
             </div>
         </div>
 
         <!-- Mobile / Tablet Collapsible Navigation Drawer -->
-        <nav id="mobileNavPanel" aria-label="Mobile Navigation" class="hidden lg:hidden border-t border-slate-200/80 bg-white/95 backdrop-blur-md px-4 py-3 shadow-lg">
+        <nav id="mobileNavPanel" aria-label="Mobile Navigation" class="hidden xl:hidden border-t border-slate-200/80 bg-white/95 backdrop-blur-md px-4 py-3 shadow-lg">
             <div class="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs font-bold text-slate-700">
                 <a href="#" class="mobile-nav-link glass-pill px-3 py-2.5 min-h-[44px] rounded-xl flex items-center gap-2 hover:text-red-600 transition">
                     <i class="fa-solid fa-house text-amber-600" aria-hidden="true"></i> Home
@@ -658,7 +660,7 @@
                                     </p>
                                 </div>
                                 <a href="#banners" class="text-xs font-extrabold text-red-600 hover:text-red-700 bg-red-50 px-3.5 py-2.5 min-h-[44px] rounded-xl border border-red-200 inline-flex items-center transition">
-                                    View All 17 Banners &rarr;
+                                    View All 18 Banners &rarr;
                                 </a>
                             </div>
                         </div>
@@ -716,6 +718,7 @@
                                             <option value="Java Full Stack Development">Java Full Stack Development</option>
                                             <option value="Python, AI, ML & AI Agents (8 Months)">Python, AI, ML &amp; AI Agents (8 Months)</option>
                                             <option value="Python Programming for AI">Python Programming for AI</option>
+                                            <option value="Python with Data Analysis">Python with Data Analysis</option>
                                             <option value="Data Science with AI">Data Science with AI</option>
                                             <option value="MERN Stack Development">MERN Stack Development</option>
                                             <option value="Website Design (HTML, CSS, JS, WordPress)">Website Design (HTML, CSS, JS, WordPress)</option>
@@ -811,14 +814,14 @@
                         Explore Our December Offer &amp; Course Banner Gallery
                     </h2>
                     <p class="text-slate-300 mt-3 text-sm sm:text-base">
-                        Browse all 17 official banners across Career Development Courses, Advance Excel + Tally Prime + SAP FICO, Kids Python Coding, PGT/TGT Crash Course, AI &amp; Data Science, Digital Marketing, CMA Foundation, and University Programs. Click any banner to zoom.
+                        Browse all 18 official banners across Career Development Courses, Python with Data Analysis, Advance Excel + Tally Prime + SAP FICO, Kids Python Coding, PGT/TGT Crash Course, AI &amp; Data Science, Digital Marketing, CMA Foundation, and University Programs. Click any banner to zoom.
                     </p>
                 </div>
 
                 <!-- Category Filter Controls -->
                 <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 mb-8 sm:mb-10" role="group" aria-label="Filter banners by category">
                     <button type="button" data-filter="all" aria-pressed="true" class="gallery-filter-btn bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm px-4 py-2.5 min-h-[44px] inline-flex items-center justify-center rounded-full transition shadow">
-                        All Banners (17)
+                        All Banners (18)
                     </button>
                     <button type="button" data-filter="offer" aria-pressed="false" class="gallery-filter-btn glass-dark text-slate-100 font-bold text-xs sm:text-sm px-4 py-2.5 min-h-[44px] inline-flex items-center justify-center rounded-full transition">
                         December Offer &amp; Career
@@ -1177,6 +1180,26 @@
                         </div>
                     </article>
 
+                    <!-- 18. Python with Data Analysis -->
+                    <article data-category="ai-dev" class="gallery-card glass-dark rounded-2xl p-4 border border-teal-400/60 flex flex-col justify-between group">
+                        <div>
+                            <button type="button" data-open-banner="17" class="relative w-full overflow-hidden rounded-xl bg-slate-950 aspect-[4/3] block">
+                                <img src="images/python-with-data-analysis-banner.jpg" alt="Python with Data Analysis Course Banner - NumPy, Pandas, Matplotlib, Seaborn, SQL & Power BI at AppleTree Infotech" width="1024" height="1024" loading="lazy" decoding="async" class="w-full h-full object-contain group-hover:scale-105 transition duration-500">
+                                <span class="absolute top-2 left-2 bg-teal-500 text-slate-950 text-[10px] font-black uppercase px-2.5 py-1 rounded-md">New • Data Analytics</span>
+                            </button>
+                            <h3 class="font-bold text-white text-base font-heading mt-3">Python with Data Analysis</h3>
+                            <p class="text-xs text-slate-300 mt-1">Core Python, NumPy, Pandas, Data Cleaning &amp; EDA, Matplotlib, Seaborn, SQL, Excel &amp; Power BI Dashboards.</p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-700 flex gap-2">
+                            <button type="button" data-open-banner="17" class="flex-1 bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold py-2 rounded-lg transition">
+                                <i class="fa-solid fa-expand mr-1" aria-hidden="true"></i> Fullscreen
+                            </button>
+                            <a href="https://wa.me/917503962162?text=Hello,%20I%20want%20details%20for%20Python%20with%20Data%20Analysis%20under%20the%20December%20Offer!" target="_blank" rel="noopener noreferrer" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold py-2 rounded-lg text-center transition">
+                                <i class="fa-brands fa-whatsapp mr-1" aria-hidden="true"></i> Enquire
+                            </a>
+                        </div>
+                    </article>
+
                 </div>
             </div>
         </section>
@@ -1287,6 +1310,37 @@
                                 <span class="text-base font-extrabold text-blue-600 block">₹26,625 <span class="text-[10px] text-emerald-700 font-bold">(25% OFF)</span></span>
                             </div>
                             <a href="https://wa.me/917503962162?text=I%20am%20interested%20in%20Data%20Science%20with%20AI%20under%20December%20Offer" target="_blank" rel="noopener noreferrer" class="bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl transition">
+                                Enquire Now
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Course 3B: Python with Data Analysis -->
+                    <article class="glass-card rounded-3xl p-6 border-2 border-teal-200 transition duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-2xl group-hover:bg-teal-600 group-hover:text-white transition">
+                                    <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                                </span>
+                                <div class="flex flex-col items-end gap-1">
+                                    <span class="bg-teal-600 text-white text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full">New • 25% OFF</span>
+                                    <span class="bg-emerald-100 text-emerald-800 text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full">or Buy 1 Get 1 Free</span>
+                                </div>
+                            </div>
+                            <h3 class="text-xl font-bold font-heading text-slate-900">Python with Data Analysis</h3>
+                            <p class="text-xs text-slate-600 mt-1 mb-4">Python, NumPy, Pandas, Matplotlib, Seaborn, SQL &amp; Power BI.</p>
+                            <ul class="space-y-2 text-xs text-slate-700 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-500" aria-hidden="true"></i> Data Cleaning, Wrangling &amp; EDA Projects</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-500" aria-hidden="true"></i> Interactive Power BI &amp; Excel Dashboards</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emerald-500" aria-hidden="true"></i> Real Business Case Studies &amp; Certificate</li>
+                            </ul>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                            <div>
+                                <span class="text-xs text-slate-500 line-through">₹25,500</span>
+                                <span class="text-base font-extrabold text-teal-700 block">₹19,125 <span class="text-[10px] text-emerald-700 font-bold">(25% OFF)</span></span>
+                            </div>
+                            <a href="https://wa.me/917503962162?text=I%20am%20interested%20in%20Python%20with%20Data%20Analysis%20under%20December%20Offer" target="_blank" rel="noopener noreferrer" class="bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl transition">
                                 Enquire Now
                             </a>
                         </div>
@@ -1861,6 +1915,19 @@
                             <li>&bull; SAP ABAP: Reports, ALV, Smart Forms, OOP ABAP, BAPI &amp; RFC</li>
                         </ul>
                     </details>
+
+                    <details name="syllabus" class="group glass-dark p-5 rounded-2xl cursor-pointer md:col-span-2">
+                        <summary class="flex justify-between items-center gap-3 min-h-[44px] font-bold text-white text-sm sm:text-base list-none">
+                            <span><i class="fa-solid fa-chart-line text-teal-400 mr-2" aria-hidden="true"></i>Python with Data Analysis Syllabus (NumPy, Pandas, SQL &amp; Power BI)</span>
+                            <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition shrink-0" aria-hidden="true"></i>
+                        </summary>
+                        <ul class="text-xs sm:text-sm text-slate-300 mt-3 space-y-1.5 leading-relaxed">
+                            <li>&bull; Core Python, Data Structures, File Handling &amp; Jupyter Notebook Workflows</li>
+                            <li>&bull; NumPy Arrays, Pandas DataFrames, Data Cleaning, Merging &amp; Exploratory Data Analysis (EDA)</li>
+                            <li>&bull; Data Visualization with Matplotlib &amp; Seaborn + SQL Queries &amp; Excel Analytics Integration</li>
+                            <li>&bull; Interactive Power BI Dashboards, Real-World Business Case Studies &amp; Job Interview Prep</li>
+                        </ul>
+                    </details>
                 </div>
             </div>
         </section>
@@ -2093,6 +2160,7 @@
                                     <option value="35500" data-course="Java Full Stack Development">Java Full Stack Development (₹35,500)</option>
                                     <option value="45000" data-course="Python, AI, ML & AI Agents (8 Months)">Python, AI, ML &amp; AI Agents - 8 Months (₹45,000)</option>
                                     <option value="35500" data-course="Data Science with AI (Python)">Data Science with AI (₹35,500)</option>
+                                    <option value="25500" data-course="Python with Data Analysis">Python with Data Analysis (₹25,500)</option>
                                     <option value="25500" data-course="MERN Stack Development">MERN Stack Development (₹25,500)</option>
                                     <option value="25500" data-course="Digital Marketing with AI">Digital Marketing with AI (₹25,500)</option>
                                     <option value="35500" data-course=".NET Core Development">.NET Core Development (₹35,500)</option>
@@ -2341,6 +2409,7 @@
                                     <option value="Java Full Stack Development">Java Full Stack Development</option>
                                     <option value="Python, AI, ML & AI Agents (8 Months)">Python, AI, ML &amp; AI Agents (8 Months)</option>
                                     <option value="Data Science with AI (Python)">Data Science with AI (Python)</option>
+                                    <option value="Python with Data Analysis">Python with Data Analysis</option>
                                     <option value="MERN Stack Development">MERN Stack Development</option>
                                     <option value="Digital Marketing with AI">Digital Marketing with AI</option>
                                     <option value="Website Design & UI/UX">Website Design &amp; UI/UX</option>
@@ -2464,6 +2533,7 @@
                 <ul class="space-y-1.5 text-xs text-slate-400">
                     <li><a href="#courses" class="hover:text-white transition">Java Full Stack Development</a></li>
                     <li><a href="#courses" class="hover:text-white transition">Python, AI, ML &amp; AI Agents</a></li>
+                    <li><a href="#courses" class="hover:text-white transition">Python with Data Analysis</a></li>
                     <li><a href="#courses" class="hover:text-white transition">MERN Stack &amp; Website Design</a></li>
                     <li><a href="#courses" class="hover:text-white transition">Digital Marketing with AI</a></li>
                     <li><a href="#courses" class="hover:text-white transition">SAP FICO &amp; ABAP</a></li>
@@ -2542,7 +2612,7 @@
                     Banner Preview
                 </h2>
                 <div class="flex items-center space-x-2 shrink-0">
-                    <span id="modalCounter" class="text-xs text-slate-300 font-mono">1 / 17</span>
+                    <span id="modalCounter" class="text-xs text-slate-300 font-mono">1 / 18</span>
                     <form method="dialog">
                         <button type="submit" aria-label="Close banner preview" autofocus class="bg-slate-800 hover:bg-red-600 text-white w-11 h-11 rounded-lg flex items-center justify-center text-lg font-bold transition">
                             &times;
@@ -2606,7 +2676,7 @@
                 });
             }
 
-            // 1. Banner Gallery Dataset (17 posters)
+            // 1. Banner Gallery Dataset (18 posters)
             const BANNERS = [
                 { src: 'images/december-special-offer.jpg', title: 'December Offer (10th – 20th Dec 2026): 25% OFF & Buy 1 Get 1 Course Free' },
                 { src: 'images/top-4-career-development-courses.jpg', title: 'Top 4 Career Development Courses (MS Office, Web Design, Digital Marketing, Python AI)' },
@@ -2624,7 +2694,8 @@
                 { src: 'images/python-coding-for-kids.jpg', title: 'Learn Python Coding for Kids (Age 10+) — Games, Logic & AI Basics' },
                 { src: 'images/pgt-tgt-crash-course-2026.jpg', title: '2026 Crash Course for PGT / TGT Computer Science Exam' },
                 { src: 'images/university-admissions-emi-banner-2.jpg', title: 'Distance, Regular & Online University Admissions with Monthly EMI' },
-                { src: 'images/advance-excel-tally-sap-fico.jpg', title: 'Advance Excel + Tally Prime + SAP FICO — Career Program' }
+                { src: 'images/advance-excel-tally-sap-fico.jpg', title: 'Advance Excel + Tally Prime + SAP FICO — Career Program' },
+                { src: 'images/python-with-data-analysis-banner.jpg', title: 'Python with Data Analysis — NumPy, Pandas, SQL & Power BI' }
             ];
 
             const CAMPUS_PHOTOS = [
